@@ -45,6 +45,15 @@ Output-
 
 
 3. use the SVM with RBF kernel on the same dataset. How the result changed?
+
+**Objective**: In this we will try fitting the same data set on SVM and RBF kernel dataset, then observe the result.
+
+**Approach**: The approach is similar to previous models, here we will do two times for two models this SVM with linear once and SVM with RBF kernel once.
+
+**Parameters** : Similar to the previous one, in SVC function we pass linear for linear SVM and rbf for rbf kernell.  
+
+**Conclusion** : From the output of the third question we can observe that the accuracy of the linear SVM(0.966) is higher than the accuracy of the rbf kernell(0.9)
+
 Code-
 
 ![](https://github.com/VineethDvv/Python-ICP_4/blob/master/screenshots/task_3%20code_1.PNG)
